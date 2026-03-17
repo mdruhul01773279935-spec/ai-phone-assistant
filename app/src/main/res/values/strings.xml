@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Phone Assistant</string>
+    
+    <!-- Permissions -->
+    <string name="permission_microphone_title">Microphone</string>
+    <string name="permission_microphone_description">Required for voice commands</string>
+    <string name="permission_overlay_title">Display over other apps</string>
+    <string name="permission_overlay_description">Required for floating bubble</string>
+    <string name="permission_accessibility_title">Accessibility Service</string>
+    <string name="permission_accessibility_description">Required to control your phone</string>
+    <string name="permission_phone_title">Phone</string>
+    <string name="permission_phone_description">Required to make calls</string>
+    <string name="permission_sms_title">SMS</string>
+    <string name="permission_sms_description">Required to send text messages</string>
+    
+    <!-- Chat -->
+    <string name="chat_hint">Type your message or tap mic for voice...</string>
+    <string name="chat_send">Send</string>
+    <string name="voice_listening">Listening...</string>
+    <string name="voice_processing">Processing...</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="api_key_title">OpenAI API Key</string>
+    <string name="api_key_description">Required for AI processing</string>
+    <string name="api_key_hint">Enter your OpenAI API key</string>
+    <string name="language_title">Language</string>
+    <string name="language_description">Choose your preferred language</string>
+    <string name="tts_title">Text-to-Speech</string>
+    <string name="tts_speed_title">Speech Speed</string>
+    <string name="services_title">Services</string>
+    <string name="floating_bubble_title">Floating Bubble</string>
+    <string name="floating_bubble_description">Show floating voice button</string>
+    <string name="accessibility_service_title">Accessibility Service</string>
+    <string name="accessibility_service_description">Enable to control your phone</string>
+    
+    <!-- Onboarding -->
+    <string name="welcome_title">Welcome to AI Phone Assistant</string>
+    <string name="welcome_description">Your personal AI assistant that can control your phone with voice commands in English and Bangla.</string>
+    <string name="setup_permissions">Set up permissions to get started</string>
+    <string name="continue_button">Continue</string>
+    <string name="skip_button">Skip</string>
+    <string name="next_button">Next</string>
+    <string name="finish_button">Finish</string>
+    
+    <!-- Actions -->
+    <string name="action_settings">Settings</string>
+    <string name="action_clear_chat">Clear Chat</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_disable">Disable</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    
+    <!-- Status -->
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_processing">Processing</string>
+    <string name="status_ready">Ready</string>
+    
+    <!-- Errors -->
+    <string name="error_microphone_permission">Microphone permission required for voice commands</string>
+    <string name="error_overlay_permission">Overlay permission required for floating bubble</string>
+    <string name="error_accessibility_service">Accessibility service required for phone control</string>
+    <string name="error_api_key_missing">OpenAI API key required</string>
+    <string name="error_api_key_invalid">Invalid API key</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_speech_recognition">Speech recognition not available</string>
+    <string name="error_tts">Text-to-speech not available</string>
+    
+    <!-- Notifications -->
+    <string name="notification_assistant_active">AI Assistant Active</string>
+    <string name="notification_assistant_description">Tap the floating bubble to give voice commands</string>
+    <string name="notification_action_voice">Voice Command</string>
+    <string name="notification_action_stop">Stop</string>
+    
+    <!-- Languages -->
+    <string name="language_auto">Auto-detect</string>
+    <string name="language_english">English</string>
+    <string name="language_bengali">বাংলা (Bengali)</string>
+    
+    <!-- App names (for reference) -->
+    <string name="app_chrome">Chrome</string>
+    <string name="app_whatsapp">WhatsApp</string>
+    <string name="app_youtube">YouTube</string>
+    <string name="app_facebook">Facebook</string>
+    <string name="app_camera">Camera</string>
+    <string name="app_gallery">Gallery</string>
+    <string name="app_settings">Settings</string>
+    <string name="app_calculator">Calculator</string>
+    <string name="app_clock">Clock</string>
+    <string name="app_maps">Maps</string>
+    <string name="app_play_store">Play Store</string>
+    <string name="app_phone">Phone</string>
+    <string name="app_messages">Messages</string>
+    <string name="app_contacts">Contacts</string>
+</resources>

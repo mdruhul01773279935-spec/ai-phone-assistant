@@ -1,0 +1,82 @@
+{
+  "chrome": {
+    "package": "com.android.chrome",
+    "aliases": ["browser", "ব্রাউজার", "ক্রোম", "গুগল", "google chrome"]
+  },
+  "whatsapp": {
+    "package": "com.whatsapp",
+    "aliases": ["হোয়াটসঅ্যাপ", "ওয়াটসঅ্যাপ", "whats app"]
+  },
+  "youtube": {
+    "package": "com.google.android.youtube",
+    "aliases": ["ইউটিউব", "you tube"]
+  },
+  "facebook": {
+    "package": "com.facebook.katana",
+    "aliases": ["ফেসবুক", "fb"]
+  },
+  "camera": {
+    "package": "com.android.camera",
+    "aliases": ["ক্যামেরা", "photo", "ছবি তোল"]
+  },
+  "gallery": {
+    "package": "com.google.android.apps.photos",
+    "aliases": ["গ্যালারি", "ছবি", "photos", "images"]
+  },
+  "settings": {
+    "package": "com.android.settings",
+    "aliases": ["সেটিংস", "setting"]
+  },
+  "calculator": {
+    "package": "com.google.android.calculator",
+    "aliases": ["ক্যালকুলেটর", "calc", "হিসাব"]
+  },
+  "clock": {
+    "package": "com.google.android.deskclock",
+    "aliases": ["ঘড়ি", "এলার্ম", "alarm", "timer"]
+  },
+  "maps": {
+    "package": "com.google.android.apps.maps",
+    "aliases": ["ম্যাপ", "গুগল ম্যাপ", "navigation", "directions"]
+  },
+  "play_store": {
+    "package": "com.android.vending",
+    "aliases": ["প্লে স্টোর", "store", "market"]
+  },
+  "phone": {
+    "package": "com.android.dialer",
+    "aliases": ["ফোন", "কল", "call", "dialer"]
+  },
+  "messages": {
+    "package": "com.google.android.apps.messaging",
+    "aliases": ["মেসেজ", "এসএমএস", "sms", "text"]
+  },
+  "contacts": {
+    "package": "com.android.contacts",
+    "aliases": ["কন্টাক্ট", "পরিচিতি", "phonebook"]
+  },
+  "gmail": {
+    "package": "com.google.android.gm",
+    "aliases": ["জিমেইল", "email", "mail"]
+  },
+  "spotify": {
+    "package": "com.spotify.music",
+    "aliases": ["music", "গান", "spotify"]
+  },
+  "instagram": {
+    "package": "com.instagram.android",
+    "aliases": ["insta", "ig"]
+  },
+  "twitter": {
+    "package": "com.twitter.android",
+    "aliases": ["x", "tweet"]
+  },
+  "telegram": {
+    "package": "org.telegram.messenger",
+    "aliases": ["টেলিগ্রাম"]
+  },
+  "messenger": {
+    "package": "com.facebook.orca",
+    "aliases": ["মেসেঞ্জার", "fb messenger"]
+  }
+}
